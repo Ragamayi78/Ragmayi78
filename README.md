@@ -37,3 +37,8 @@ An AI-powered learning platform designed to support students with ADHD and dysle
 <p align="center">
   <img src="Banner (1).png" width="100%" />
 </p>
+## 🌌 Explore My Portfolio
+
+🚀 **[Visit My Interactive 3D Portfolio](https://ragamayi-cosmic-portfolio.lovable.app/)**
+
+Explore my projects, technical skills, experience, education, and journey through an interactive 3D universe.
