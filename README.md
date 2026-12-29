@@ -34,3 +34,6 @@ An AI-powered learning platform designed to support students with ADHD and dysle
 - GitHub: https://github.com/Ragamayi78
 
 *Learning, building, and growing one project at a time.*
+<p align="center">
+  <img src="Ragamayi_ Build, Learn, Innovate.png" width="100%" />
+</p>
