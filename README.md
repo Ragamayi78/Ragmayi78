@@ -1,37 +1,36 @@
-# Hi, I'm Ragamayi! 👋
+# Hi, I'm Ragamayi 👋
 
-### Computer Science Engineering Student | Aspiring Software Developer
+🎓 Computer Science Engineering Student | Aspiring Software Developer | Entrepreneur
 
-I'm a Computer Science Engineering student interested in building technology, exploring AI, and turning ideas into meaningful solutions.
+I'm passionate about building technology that solves real-world problems. I enjoy exploring software development, artificial intelligence, and entrepreneurship.
 
-- 🎓 Pursuing BE in Computer Science Engineering.
-- 💻 Learning Data Structures, Java, Python, and Web Development.
-- 🤖 Exploring Artificial Intelligence and Full-Stack Development.
-- 🚀 Co-Founder at Aethel Media.
-- 🌱 Always curious about technology, entrepreneurship, and new ideas.
+### 💻 Technical Skills
+- **Languages:** C, Python, Java, JavaScript, TypeScript
+- **Frontend:** HTML, CSS, React, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code
 
-### 🛠️ Languages & Technologies
+### 🚀 Featured Project
+**AdaptEd – AI-Powered Inclusive Learning Platform**
 
-- C
-- Java
-- Python
-- HTML
-- CSS
-- JavaScript
-- MySQL
-- React
-- Node.js
+An AI-powered learning platform designed to support students with ADHD and dyslexia through personalized learning assistance and accessibility-focused features.
 
-### 📌 Featured Projects
+[View Project](https://github.com/Ragamayi78/adapted-learning-platform)
 
-**AdaptEd** – An AI-powered personalized learning platform designed to support college students with ADHD and dyslexia.
+### 🏆 Achievements & Learning
+- 4th Place – Zero to One Hack
+- Java Programming Fundamentals – Infosys Springboard
+- Prompt Engineering and ChatGPT – SWAYAM Plus / ExcelR
 
-More projects coming soon!
+### 🌱 Currently Exploring
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Artificial Intelligence
+- Entrepreneurship and Product Development
 
-### 🌟 Interests
+### 📫 Connect With Me
+- LinkedIn: [Add your LinkedIn profile URL]
+- GitHub: https://github.com/Ragamayi78
 
-Artificial Intelligence • Software Development • Entrepreneurship • Problem Solving • Creative Thinking
-
----
-
-*Always learning. Always building. Always curious.*
+*Learning, building, and growing one project at a time.*
