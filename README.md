@@ -30,7 +30,7 @@ An AI-powered learning platform designed to support students with ADHD and dysle
 - Entrepreneurship and Product Development
 
 ### 📫 Connect With Me
-- LinkedIn: [Add your LinkedIn profile URL]
+- LinkedIn: www.linkedin.com/in/ragamayi-devarasetty
 - GitHub: https://github.com/Ragamayi78
 
 *Learning, building, and growing one project at a time.*
